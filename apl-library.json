@@ -1,0 +1,20 @@
+{
+  "name": "mibz2",
+  "package": "mibz2",
+  "version": "1.0.0",
+  "title": "مكتبة mibz2 للغة APL",
+  "description": "مكتبة mibz2 للغة APL. كلمات عربية للغة APL تلف حزمة mibz2.",
+  "entry": "mibz2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mibz2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mibz2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mibz2"
+}
